@@ -5,13 +5,24 @@
     <a href="https://jimmydaddy.github.io/react-native-image-marker/"><h1 style="color: #424E6D">react native image marker</h1></a>
     <h6>Add text or icon watermarks to images</h6>
 </div>
-
 <div align="center">
 
-[![npm version](https://img.shields.io/npm/v/react-native-image-marker.svg?logo=npm)](https://www.npmjs.com/package/react-native-image-marker) [![npm](https://img.shields.io/npm/dm/react-native-image-marker?logo=npm)](https://www.npmjs.com/package/react-native-image-marker) [![stars](https://img.shields.io/github/stars/jimmydaddy/react-native-image-marker?style=social)](https://github.com/JimmyDaddy/react-native-image-marker) [![forks](https://img.shields.io/github/forks/jimmydaddy/react-native-image-marker?style=social)](https://github.com/JimmyDaddy/react-native-image-marker/fork)[![github](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/JimmyDaddy/react-native-image-marker) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?logo=github)](https://github.com/JimmyDaddy/react-native-image-marker/pulls) ![license](https://img.shields.io/npm/l/react-native-image-marker) 
-![platform-iOS](https://img.shields.io/badge/iOS-black?logo=Apple) ![platform-Android](https://img.shields.io/badge/Android-blue?logo=Android)
-
+  [![npm version](https://img.shields.io/npm/v/react-native-image-marker.svg?logo=npm&style=for-the-badge&label=latest)](https://www.npmjs.com/package/react-native-image-marker) 
+  [![npm](https://img.shields.io/npm/dm/react-native-image-marker?logo=npm&style=for-the-badge)](https://www.npmjs.com/package/react-native-image-marker) [![npm](https://img.shields.io/npm/dt/react-native-image-marker.svg?cacheSeconds=88660&logo=npm&label=total%20downloads&style=for-the-badge)](https://www.npmjs.com/package/react-native-image-marker)
+  [![stars](https://img.shields.io/github/stars/jimmydaddy/react-native-image-marker?logo=github&style=for-the-badge)](https://github.com/JimmyDaddy/react-native-image-marker) [![forks](https://img.shields.io/github/forks/jimmydaddy/react-native-image-marker?logo=github&style=for-the-badge)](https://github.com/JimmyDaddy/react-native-image-marker/fork)
+  [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?logo=github&style=for-the-badge)](https://github.com/JimmyDaddy/react-native-image-marker/pulls) ![license](https://img.shields.io/npm/l/react-native-image-marker?style=for-the-badge)
+  [![github](https://img.shields.io/badge/github-repo-blue?logo=github&style=for-the-badge)](https://github.com/JimmyDaddy/react-native-image-marker)
+  [![CI](https://github.com/JimmyDaddy/react-native-image-marker/actions/workflows/ci.yml/badge.svg)](https://github.com/JimmyDaddy/react-native-image-marker/actions/workflows/ci.yml)
+  ![platform-iOS](https://img.shields.io/badge/iOS-black?logo=Apple&style=for-the-badge) ![platform-Android](https://img.shields.io/badge/Android-black?logo=Android&style=for-the-badge)
+  <br/>
+  
 </div>
+
+---
+> * If this library is useful to you, please give me a ⭐️. 🤩
+> * If there is any bug, please submit an issue 🐛, or create a pull request 🤓.
+> * If there is any problem about using this library, please contact me, or [open a QA discussion](https://github.com/JimmyDaddy/react-native-image-marker/discussions/categories/q-a). 🤔
+---
 
 ## Features
 
@@ -50,9 +61,7 @@
 
 #### Sample
 
-
- <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/shadow_bg_fit.jpeg" width='150'>
-
+ <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/shadow_bg_fit.jpeg" width='400'>
 
 #### Example
 
@@ -92,7 +101,6 @@ const options = {
   quality: 100,
   filename: 'test',
   saveFormat: ImageFormat.png,
-  maxSize: 1000,
 };
 Marker.markText(options);
 
@@ -102,16 +110,13 @@ Marker.markText(options);
 
 #### API
 
-
 [TextBackgroundType.stretchX](https://jimmydaddy.github.io/react-native-image-marker/enums/TextBackgroundType.html#stretchX)
 
 #### Sample
 
-
- <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/shadow_bg_sx.jpeg" width='150'>
+ <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/shadow_bg_sx.jpeg" width='400'>
 
 #### Example
-
 
 ```typescript
 import Marker, { Position, TextBackgroundType } from "react-native-image-marker"
@@ -148,7 +153,6 @@ const options = {
   quality: 100,
   filename: 'test',
   saveFormat: ImageFormat.png,
-  maxSize: 1000,
 };
 Marker.markText(options);
 ```
@@ -157,16 +161,13 @@ Marker.markText(options);
 
 #### API
 
-
 [TextBackgroundType.stretchY](https://jimmydaddy.github.io/react-native-image-marker/enums/TextBackgroundType.html#stretchY)
 
 #### Sample
 
-
- <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/shadow_bg_sy.jpeg" width='150'>
+ <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/shadow_bg_sy.jpeg" width='400'>
 
 #### Example
-
 
 ```typescript
 import Marker, { Position, TextBackgroundType } from "react-native-image-marker"
@@ -203,7 +204,6 @@ const options = {
   quality: 100,
   filename: 'test',
   saveFormat: ImageFormat.png,
-  maxSize: 1000,
 };
 ImageMarker.markText(options);
 
@@ -213,16 +213,13 @@ ImageMarker.markText(options);
 
 #### API
 
-
 [TextBackgroundType.cornerRadius](https://jimmydaddy.github.io/react-native-image-marker/enums/TextBackgroundType.html#cornerRadius)
 
 #### Sample
 
-
- <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/textbgcornerradius.png" width='150'>
+ <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/textbgcornerradius.png" width='400'>
 
 #### Example
-
 
 ```typescript
 import Marker, { Position } from "react-native-image-marker"
@@ -268,7 +265,6 @@ const options = {
   quality: 100,
   filename: 'test',
   saveFormat: ImageFormat.png,
-  maxSize: 1000,
 };
 ImageMarker.markText(options);
 
@@ -278,17 +274,13 @@ ImageMarker.markText(options);
 
 #### API
 
-
 [ShadowLayerStyle](https://jimmydaddy.github.io/react-native-image-marker/interfaces/ShadowLayerStyle.html)
 
 #### Sample
 
-
- <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/shadow.jpeg" width='150'>
+ <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/shadow.jpeg" width='400'>
 
 #### Example
-
-
 
 ```typescript
 import Marker, { Position, TextBackgroundType } from "react-native-image-marker"
@@ -320,7 +312,6 @@ const options = {
   quality: 100,
   filename: 'test',
   saveFormat: ImageFormat.png,
-  maxSize: 1000,
 };
 Marker.markText(options);
 
@@ -328,19 +319,11 @@ Marker.markText(options);
 
 ### Multiple text watermarks
 
-#### API
-
-
-[markImage](https://jimmydaddy.github.io/react-native-image-marker/classes/Marker.html#markImage)
-
 #### Sample
 
-
- <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/multipletexts.png" width='150'>
+ <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/multipletexts.png" width='400'>
 
 #### Example
-
-
 
 ```typescript
 import Marker, { Position, TextBackgroundType } from "react-native-image-marker"
@@ -387,16 +370,13 @@ Marker.markText({
 
 #### Sample
 
-
 <p>
- <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/rotatetexts_1.png" width='150'>
- <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/textswihoutbg.png" width='150'>
- <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/rotatetexts.png" width='150'>
+ <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/rotatetexts_1.png" width='300'>
+ <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/textswihoutbg.png" width='300'>
+ <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/rotatetexts.png" width='300'>
 </p>
 
 #### Example
-
-
 
 ```typescript
 import Marker, { Position, TextBackgroundType } from "react-native-image-marker"
@@ -450,12 +430,9 @@ Marker.markText({
 
 #### Sample
 
-
- <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/imagewatermark.png" width='150'>
+ <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/imagewatermark.png" width='400'>
 
 #### Example
-
-
 
 ```typescript
 import Marker, { Position, TextBackgroundType } from "react-native-image-marker"
@@ -475,21 +452,19 @@ Marker.markImage({
 
 ```
 
-
 ### Multiple icon watermarks
 
 > Note: ***require Android >= N, iOS >= iOS 13***
 
+#### API
+
+[markImage](https://jimmydaddy.github.io/react-native-image-marker/classes/Marker.html#markImage)
+
 #### Sample
 
-
-
- <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/multiple_icon_markers.png" width='150'>
-
+ <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/multiple_icon_markers.png" width='400'>
 
 #### Example
-
-
 
 ```typescript
 import Marker, { Position, TextBackgroundType } from "react-native-image-marker"
@@ -523,14 +498,12 @@ Marker.markImage({
 
 #### Sample
 
-
 <p>
- <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/rotatebg.png" width='150'>
- <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/rotateimageicon.png" width='150'>
+ <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/rotatebg.png" width='400'>
+ <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/rotateimageicon.png" width='400'>
 </p>
 
 #### Example
-
 
 ```typescript
 import Marker, { Position, TextBackgroundType } from "react-native-image-marker"
@@ -603,12 +576,9 @@ Marker.markText({
 
 #### Sample
 
-
- <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/rotateicon.png" width='150'>
+ <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/rotateicon.png" width='400'>
 
 #### Example
-
-
 
 ```typescript
 import Marker, { Position, TextBackgroundType } from "react-native-image-marker"
@@ -632,12 +602,9 @@ Marker.markImage({
 
 #### Sample
 
-
- <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/alphabgonly.png" width='150'>
+ <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/alphabgonly.png" width='400'>
 
 #### Example
-
-
 
 ```typescript
 import Marker, { Position, TextBackgroundType } from "react-native-image-marker"
@@ -661,12 +628,9 @@ Marker.markImage({
 
 #### Sample
 
-
- <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/alphicononly.png" width='150'>
+ <img src="https://raw.githubusercontent.com/JimmyDaddy/react-native-image-marker/master/assets/alphicononly.png" width='400'>
 
 #### Example
-
-
 
 ```typescript
 import Marker, { Position, TextBackgroundType } from "react-native-image-marker"
@@ -692,7 +656,8 @@ Marker.markImage({
 | ---------------------| --------------------------------- |
 | < 0.60.0             | v0.5.2 or earlier                 |
 | >= 0.60.0, ***iOS < 13, Android < N(API Level 24)*** | v1.0.x |
-| >= 0.60.0, other cases | v1.1.0 or later |
+|  0.60.0  <= rn version < 0.73.0 | v1.1.x |
+| >= 0.73.0, other cases | v1.2.0 or later |
 
 > ***Note: This table is only applicable to major versions of react-native-image-marker. Patch versions should be backwards compatible.***
 
@@ -703,9 +668,7 @@ Marker.markImage({
   * react-native link (RN version < 0.60.0)
   * [auto link](https://github.com/react-native-community/cli/blob/main/docs/autolinking.md)(RN version > 0.60.0)
 
-> **RN version < 0.60.0 please use v0.5.2 or older**
-
-#### iOS Pod Install (RN version < 0.60.0)
+### iOS Pod Install (RN version < 0.60.0)
 
 You can use `pod` instead of `link`. Add following lines in your `Podfile`:
 
@@ -716,17 +679,9 @@ pod 'RNImageMarker', :path => '../node_modules/react-native-image-marker'
 ## API
 
 * [the latest version](https://jimmydaddy.github.io/react-native-image-marker/classes/Marker.html)
-* [v1.0.x](https://jimmydaddy.github.io/react-native-image-marker/v1.0.x/classes/Marker.html)
+* [v1.1.x](https://github.com/JimmyDaddy/react-native-image-marker/wiki/v1.1.x)
+* [v1.0.x](https://github.com/JimmyDaddy/react-native-image-marker/wiki/v1.0.x)
 * If you are using a version lower than 1.0.0, please go to [v0.9.2](https://github.com/JimmyDaddy/react-native-image-marker/wiki/0.9.2)
-
-## Extra about Android decoding image
-
-This library use [Fresco](https://github.com/facebook/fresco) to decode image on Android. You can set your configuration through [Configure Fresco in React Native](https://medium.com/in-the-hudl/configure-fresco-in-react-native-28c2bc7dcc4d)
-
-* RN version < 0.60.0 use fresco v1.10.0
-* RN version >= 0.60.0 use fresco v2.0.0 +
-
-> [ref](https://github.com/facebook/react-native/blob/8cf9505bd27c5dade33b17cc177fa5ef1613dbcd/ReactAndroid/gradle.properties#L15)
 
 ## Save image to file
 
@@ -755,6 +710,9 @@ git clone git@github.com:JimmyDaddy/react-native-image-marker.git
 
 cd ./react-native-image-marker
 
+# install dependencies
+yarn
+
 # Android
 # Open an android emulator or connect a real device at first
 yarn example android
@@ -774,6 +732,8 @@ See the [contributing guide](CONTRIBUTING.md) to learn how to contribute to the 
 
 ---
 
-If this library is useful to you, please give me a ⭐️. 🤩
+* If this library is useful to you, please give me a ⭐️. 🤩
+* If there is any bug, please submit an issue 🐛, or create a pull request 🤓.
+* If there is any problem about using this library, please contact me, or [open a QA discussion](https://github.com/JimmyDaddy/react-native-image-marker/discussions/categories/q-a). 🤔
 
 Made with [create-react-native-library](https://github.com/callstack/react-native-builder-bob)
